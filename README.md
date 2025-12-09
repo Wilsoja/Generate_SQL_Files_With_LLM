@@ -1,7 +1,7 @@
 # Generate_SQL_Files_With_LLM
 Generate queries (individual SQL files) to later execute with batch automation using the HANA CLI
 
-uses Python against Azure Cloud OpenAI LLM to generate files.   Once your files are created you can automate the execution of said files with https://github/WilsoJa/Eclipse_Execution_Automation
+uses Python against Azure Cloud OpenAI LLM to generate files.   Once your files are created you can automate the execution of said files with https://github.com/Wilsoja/Eclipse_Execution_Automation
 
 
 
